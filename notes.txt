@@ -1,2 +1,5 @@
 hello this is for the github practice
 this is for the another git practice
+this is for the feature2 branch
+this is for the feature2 2nd branch
+this is for the switching feature1 branch.
